@@ -22,3 +22,4 @@ repack/
 translation sheets/
 translation sheets backup/
 txt for encrypt/
+*/__pycache__/
