@@ -1,0 +1,24 @@
+.venv/
+agesmktwotools/
+bin ext/
+bin merge/
+boot ext/
+dat ext/
+dat merge/
+dat repack/
+dat working/
+epk ext/
+epk merge/
+font works/
+gui textures/
+hanafuda logos/
+imgs/
+mge works/
+old patch/
+old works/
+output/
+output backup/
+repack/
+translation sheets/
+translation sheets backup/
+txt for encrypt/
